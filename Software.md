@@ -1,0 +1,4 @@
+### Terminology
+- Switch
+- Button
+- Key
