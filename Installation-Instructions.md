@@ -10,10 +10,19 @@
 
 ### Software
 
+1. `File` > `Clone a repository` > https://github.com/andrewsng/assistive-technology.git
+
 ### Hardware
+
+1. Open most recent version of the `.ino` from the [GitHub repository](https://github.com/andrewsng/assistive-technology) `main` branch.
+2. 
 
 ## Compiled Executable File
 
 ### Software
 
+_Coming soon!_
+
 ### Hardware
+
+Same instructions as **Building from Source**.
