@@ -1,3 +1,5 @@
+> This page references information also available via our [System Architecture](https://github.com/andrewsng/assistive-technology/wiki/System-Architecture) diagram.
+
 ### Input Sources
 
 #### Definitions 
