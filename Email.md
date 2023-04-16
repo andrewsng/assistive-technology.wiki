@@ -9,4 +9,4 @@
 
 #### Environment Variables
 
-We store system variables in an`.env` file. The project replicates this information format in `.env.sample` to avoid committing secrets.
+We store this information in the `.env` file. Our project replicates this information format in `.env.sample` to avoid committing secrets.
