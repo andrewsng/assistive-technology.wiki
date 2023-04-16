@@ -1,1 +1,9 @@
-[TODO: Linkage w/ environment variables]
+### Device Setup
+
+#### Add Printer
+
+#### Remove Printer
+
+#### Environment Variables
+
+#### Troubleshooting Steps
