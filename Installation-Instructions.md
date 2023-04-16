@@ -2,9 +2,16 @@
 
 ### Prerequisites
 
+### Software
+
 - [Git](https://git-scm.com/) (optional)
 - [Visual Studio 2022](https://visualstudio.microsoft.com/vs) → Community Edition
 - [Arduino IDE](https://www.arduino.cc/en/software)
+
+### Hardware
+
+- [Windows 11](https://www.microsoft.com/en-us/windows/windows-11) Laptop or Desktop (w/ administrator privileges)
+- [Arduino Uno Rev3](https://store.arduino.cc/products/arduino-uno-rev3)
 
 ## Building from Source
 
