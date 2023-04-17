@@ -22,11 +22,14 @@
 ### Hardware
 
 1. Confirm wiring with Arduino board schematic or [Tinkercad](https://www.tinkercad.com/) file.
-1. Open most recent version of the `.ino` from the [GitHub repository](https://github.com/andrewsng/assistive-technology) `main` branch.
-1. Plug device into USB port of computer
-1. `Tools` > `Board` > `Arduino Uno`
-1 `Port` > `Serial Ports` > ???
-1. Code flash...
+1. Checkout most recent version of the `.ino` from the [GitHub repository](https://github.com/andrewsng/assistive-technology) `main` branch.
+1. Plug device into USB port of the desired computer.
+1. `File` > `Open...` the relevant `.ino` file from file system.
+1. Code flash to `Verify` first and then `Upload` to physical board.
+
+#### Connection Debugging
+- `Tools` > `Board` > `Arduino Uno`
+- `Port` > `Serial Ports` > ???
 
 ## Compiled Executable File
 
