@@ -18,6 +18,9 @@
 ### Software
 
 1. `File` > `Clone a repository` > https://github.com/andrewsng/assistive-technology.git
+1. Enter the Project Solution file `VirtualMorse.sln` if it is not already opened.
+1. Ensure the required files have been created locally. (TODO: Elaborate on specific files)
+1. Press Start to build and run the project.
 
 ### Hardware
 
