@@ -22,6 +22,13 @@
 1. Ensure the required files have been created locally. (TODO: Elaborate on specific files)
 1. Press ▶️ **Start** to build and run the project.
 
+#### Required Packages
+- CsvHelper, 30.0.1
+- DotNetEnv, 2.5.0
+- MailKit, 3.6.0
+
+See also: [Install and manage packages in Visual Studio using the NuGet Package Manager](https://learn.microsoft.com/en-us/nuget/consume-packages/install-use-packages-visual-studio)
+
 ### Hardware
 
 1. Confirm wiring with Arduino board schematic or [Tinkercad](https://www.tinkercad.com/) file.
