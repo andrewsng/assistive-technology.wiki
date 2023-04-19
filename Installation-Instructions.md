@@ -41,6 +41,13 @@ See also: [Install and manage packages in Visual Studio using the NuGet Package 
 - `Tools` > `Board` > `Arduino Uno`
 - `Port` > `Serial Ports` > ???
 
+#### Setting Arduino COM Port
+1. Plug in Arduino to _any_ USB port ⁉️ 
+1. Open Device Manager
+1. Open section Ports (COM & LPT) > Arduino Uno
+1. Right Click > Properties > Port Settings > Advanced > COM Port Number > COM4
+1. FIXME: If the COM port is already in use, you will need to manually change the value within VirtualMorse source code.
+
 ## Compiled Executable File
 
 ### Software
