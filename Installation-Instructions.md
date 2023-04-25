@@ -17,7 +17,8 @@
 
 ### Software
 
-1. `File` > `Clone a repository` > https://github.com/andrewsng/assistive-technology.git
+1. Open Visual Studio IDE.
+1. `File` > `Clone a repository` > https://github.com/andrewsng/assistive-technology.git – (optional: learn more about [version control systems](https://www.git-scm.com/book/en/v2/Getting-Started-About-Version-Control))
 1. Enter the Project Solution file `VirtualMorse.sln` if it is not already opened.
 1. Ensure the required files (`AddressBook.csv`, & `test.txt`) have been created locally inside the text documents directory.
 1. Press ▶️ **Start** to build and run the project.
