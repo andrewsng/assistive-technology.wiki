@@ -19,13 +19,13 @@
 
 1. `File` > `Clone a repository` > https://github.com/andrewsng/assistive-technology.git
 1. Enter the Project Solution file `VirtualMorse.sln` if it is not already opened.
-1. Ensure the required files have been created locally. (TODO: Elaborate on specific files)
+1. Ensure the required files (`AddressBook.csv`, & `test.txt`) have been created locally inside the text documents directory.
 1. Press ▶️ **Start** to build and run the project.
 
 #### Required Packages
 - CsvHelper, 30.0.1
 - DotNetEnv, 2.5.0
-- MailKit, 3.6.0
+- MailKit, 4.0.0
 
 See also: [Install and manage packages in Visual Studio using the NuGet Package Manager](https://learn.microsoft.com/en-us/nuget/consume-packages/install-use-packages-visual-studio)
 
