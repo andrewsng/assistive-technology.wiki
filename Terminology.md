@@ -8,8 +8,11 @@
 - Current Letter: A string that stores the dots and dashes currently entered.
 - Current Word: A string that holds the current translated Morse Code characters.
 - Current Document: A string that holds all of the words sent to the screen.
+- index: the index of a specific email in the inbox. The oldest email is represented by index 1 and the newest email is represented by the largest current index.
 - C#: Programming language used to create Virtual Morse
 - .NET: C# Framework used to Manage COM ports and GUI
+- Mailkit: C# library used for sending Emails.
+- Mailkit object: an object representation of an email. Stores the sender address, receiver address, subject line, and body of an email in one variable.
 
 ## State Machine
 There are currently 10 different switches in the system. The functionality of each switch is determined by the state machine, which handles the main logic of the program. A state machine is basically a flowchart, where depending on the inputs you give it, it moves from state to state. This functionality of the state machine allows us to let one switch to do multiple different things, depending on the context surrounding it. The following headers are the currently implemented States, and what each switch does in that state.
@@ -77,4 +80,25 @@ The confirmation state is used in tandem with the command state. Functions such 
 - Switch 8 - Cancel: used to cancel the current command.
 - Switch 9: nothing
 - Switch 10: nothing
+
+##Function.cs
+This file is used to keep additionally required classes and procedures in a centralized location. The following list details all of the currently implemented classes and functions
+- Class AddressBook: used to represent one line (one nickname / address) pair.
+- Class Function: used to store helper functions.
+- Dictionary morse_map: used to translate Morse code into characters.
+- Function morseToText: function that returns the translated Morse code character.
+- Function getLastSentance: returns the last sentence in the current document.
+- Function createEmail: used to create a Mailkit object.
+- Function createReply: creates a reply to a given email using a Mailkit object. additional information can be found at https://github.com/jstedfast/MailKit/blob/master/FAQ.md#reply-message.
+- Function SendEmail: sends an email using a Mailkit object.
+- Function getEmail: retrieves an email specified by the given index.
+- Function getEmailCounts: returns the number of new, unopened, and total emails as a list.
+- Function deleteEmail: deletes the email at the specified index.
+- Function createNickname: stores the specified nickname.
+- Function readAddressBook: returns a list of all the current nickname / address pairs in the address book.
+- Function AddEmailToBook: stores the stored nickname and specified email as a new entry in the address book.
+- Function checkNicname:  checks to see if the specified nickname is in the address book. If it is, return its associated email address.
+- Function connectMailService: connects to the Mailkit Server.
+- Function connectSmtpClient: connects to the SMTP client. Used in Mailkit.
+- Function connectImapClient: connects to the IMAP client. Used in Mailkit.
 
