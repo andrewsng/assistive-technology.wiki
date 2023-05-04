@@ -4,4 +4,10 @@
 
 ![Virtual Morse 2023 Architecture](https://github.com/andrewsng/assistive-technology/blob/main/docs/virtual-morse-2023-architecture.svg)
 
-### Finalized Wiring
+### Writing State
+
+### Command State
+
+### Punctuation State
+
+
