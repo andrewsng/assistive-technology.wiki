@@ -5,6 +5,9 @@
 - Switch: The signal that the State machine uses. Button or key inputs are translated into Switches.
 - Button: Physical button on the Arduino.
 - Key: Function Keys F1 - F9.
+- Current Letter: A string that stores the dots and dashes currently entered.
+- Current Word: A string that holds the current translated Morse Code characters.
+- Current Document: A string that holds all of the words sent to the screen.
 - C#: Programming language used to create Virtual Morse
 - .NET: C# Framework used to Manage COM ports and GUI
 
