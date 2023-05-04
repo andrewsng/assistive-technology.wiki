@@ -2,16 +2,16 @@
 
 > More details about the **Input Sources**, **Input System**, and **State Machine** are available via [Terminology](https://github.com/andrewsng/assistive-technology/wiki/Terminology) section.
 
-![image](https://user-images.githubusercontent.com/43076320/236087277-2fe283a9-527d-4e78-8f78-71ae4b203733.png)
+![image](https://user-images.githubusercontent.com/43076320/236088252-cf3aedf0-7a0e-4cc9-9b35-c8b8badd3b48.png)
 
-### Writing State
-![image](https://user-images.githubusercontent.com/43076320/236087363-c92e6908-fa73-49e1-adb1-afabdf63a3f1.png)
+### Typing State
+![image](https://user-images.githubusercontent.com/43076320/236088144-a815fcb8-e789-45e9-9255-3df13b85c274.png)
 
 ### Command / Confirmation State
-![image](https://user-images.githubusercontent.com/43076320/236087659-7cdf8809-855e-4868-9234-b3f48c2016b1.png)
+![image](https://user-images.githubusercontent.com/43076320/236088067-975a6af7-bb5e-4ea1-8769-fec8f1445970.png)
 
 
 ### Punctuation State
-![image](https://user-images.githubusercontent.com/43076320/236087529-6acdea63-7e66-46ed-a2f8-9e2d3e28b119.png)
+![image](https://user-images.githubusercontent.com/43076320/236088106-9104bec0-174a-4850-9812-c01a9200a2e4.png)
 
 
