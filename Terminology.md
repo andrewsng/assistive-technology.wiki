@@ -81,7 +81,7 @@ The confirmation state is used in tandem with the command state. Functions such 
 - Switch 9: nothing
 - Switch 10: nothing
 
-##Function.cs
+## Function.cs
 This file is used to keep additionally required classes and procedures in a centralized location. The following list details all of the currently implemented classes and functions
 - Class AddressBook: used to represent one line (one nickname / address) pair.
 - Class Function: used to store helper functions.
