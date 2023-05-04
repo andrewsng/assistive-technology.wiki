@@ -5,7 +5,9 @@ This page lists certain notes and questions for the client that were unable to b
 
 ## Notes
 
-### 
+### Executable file should be compiled from source and made to run at the startup of the machine.
+
+This hasn't been fully tested by the team, but Visual Studio offers an option at `Build > Publish Virtual Morse` that walks you through the installation of the built project at some given location on the machine. Once this executable file is installed somewhere, there should be various methods online to have that file be run at Windows startup.
 
 ### Some places in the "Current System Info" document say that the email address should be read out letter by letter, but this has not been implemented.
 
