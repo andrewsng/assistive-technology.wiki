@@ -1,4 +1,4 @@
-Welcome to the [VirtualMorse 2023](https://github.com/andrewsng/assistive-technology/blob/main/README.md) wiki! 
+Welcome to the [Virtual Morse 2023](https://github.com/andrewsng/assistive-technology/blob/main/README.md) wiki! 
 
 This serves as a reference guide for the Spring 2023 senior capstone project at the [University of Alaska Fairbanks](https://www.cs.uaf.edu/).
 
@@ -42,6 +42,7 @@ The above links are available on the GitHub-hosted [wiki](https://github.com/and
         │   ├── Switch.cs
         │   └── SwitchInputEventArgs.cs
         ├── packages.config
+        ├── Printer.cs
         ├── Program.cs
         ├── Properties
         │   └── AssemblyInfo.cs
@@ -56,10 +57,10 @@ The above links are available on the GitHub-hosted [wiki](https://github.com/and
         ├── VirtualMorse.sln
         └── WritingContext.cs
 
-8 directories, 27 files
+8 directories, 28 files
 ```
 
 ## License Information
 - This project source code and respective documentation is available under the [MIT License](https://github.com/andrewsng/assistive-technology/blob/main/LICENSE).
-- For an archived copy containing the original version of VirtualMorse before the Spring 2023 update, please visit: https://github.com/jackdlarue/virtual-morse
+- For an archived copy containing the original version of Virtual Morse before the Spring 2023 update, please visit: https://github.com/jackdlarue/virtual-morse
 
