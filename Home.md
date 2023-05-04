@@ -21,8 +21,11 @@ The above links are available on the GitHub-hosted [wiki](https://github.com/and
 ```
 .
 ├── docs
+│   ├── Josh_Arduino_Board_final.svg
 │   ├── TESTING.md
 │   └── virtual-morse-2023-architecture.svg
+├── .gitignore
+├── .env.sample
 ├── LICENSE
 ├── README.md
 └── src
@@ -35,9 +38,9 @@ The above links are available on the GitHub-hosted [wiki](https://github.com/and
         ├── Input
         │   ├── ArduinoComms.cs
         │   ├── FunctionKeyInput.cs
+        │   ├── InputSource.cs
         │   ├── Switch.cs
         │   └── SwitchInputEventArgs.cs
-        ├── obj
         ├── packages.config
         ├── Program.cs
         ├── Properties
@@ -49,14 +52,11 @@ The above links are available on the GitHub-hosted [wiki](https://github.com/and
         │   ├── PunctuationState.cs
         │   ├── State.cs
         │   └── TypingState.cs
-        ├── Text_documents
-        │   ├── AddressBook.csv
-        │   └── test.txt
         ├── VirtualMorse.csproj
         ├── VirtualMorse.sln
         └── WritingContext.cs
 
-10 directories, 25 files
+8 directories, 27 files
 ```
 
 ## License Information
