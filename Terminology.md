@@ -83,22 +83,22 @@ The confirmation state is used in tandem with the command state. Functions such 
 
 ## Function.cs
 This file is used to keep additionally required classes and procedures in a centralized location. The following list details all of the currently implemented classes and functions
-- Class AddressBook: used to represent one line (one nickname / address) pair.
-- Class Function: used to store helper functions.
-- Dictionary morse_map: used to translate Morse code into characters.
-- Function morseToText: function that returns the translated Morse code character.
-- Function getLastSentance: returns the last sentence in the current document.
-- Function createEmail: used to create a Mailkit object.
-- Function createReply: creates a reply to a given email using a Mailkit object. additional information can be found at https://github.com/jstedfast/MailKit/blob/master/FAQ.md#reply-message.
-- Function SendEmail: sends an email using a Mailkit object.
-- Function getEmail: retrieves an email specified by the given index.
-- Function getEmailCounts: returns the number of new, unopened, and total emails as a list.
-- Function deleteEmail: deletes the email at the specified index.
-- Function createNickname: stores the specified nickname.
-- Function readAddressBook: returns a list of all the current nickname / address pairs in the address book.
-- Function AddEmailToBook: stores the stored nickname and specified email as a new entry in the address book.
-- Function checkNicname:  checks to see if the specified nickname is in the address book. If it is, return its associated email address.
-- Function connectMailService: connects to the Mailkit Server.
-- Function connectSmtpClient: connects to the SMTP client. Used in Mailkit.
-- Function connectImapClient: connects to the IMAP client. Used in Mailkit.
+- AddressBook: Class used to represent one line (one nickname / address) pair.
+- Function: Class used to store helper functions.
+- morse_map: Dictionary used to translate Morse code into characters.
+- morseToText: function that returns the translated Morse code character.
+- getLastSentance: returns the last sentence in the current document.
+- createEmail: used to create a Mailkit object.
+- createReply: creates a reply to a given email using a Mailkit object. additional information can be found at https://github.com/jstedfast/MailKit/blob/master/FAQ.md#reply-message.
+- SendEmail: sends an email using a Mailkit object.
+- getEmail: retrieves an email specified by the given index.
+- getEmailCounts: returns the number of new, unopened, and total emails as a list.
+- deleteEmail: deletes the email at the specified index.
+- createNickname: stores the specified nickname.
+- readAddressBook: returns a list of all the current nickname / address pairs in the address book.
+- AddEmailToBook: stores the stored nickname and specified email as a new entry in the address book.
+- checkNicname:  checks to see if the specified nickname is in the address book. If it is, return its associated email address.
+- connectMailService: connects to the Mailkit Server.
+- connectSmtpClient: connects to the SMTP client. Used in Mailkit.
+- connectImapClient: connects to the IMAP client. Used in Mailkit.
 
