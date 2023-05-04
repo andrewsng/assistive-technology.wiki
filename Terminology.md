@@ -1,17 +1,17 @@
 > This page references information also available via our [System Architecture](https://github.com/andrewsng/assistive-technology/wiki/System-Architecture) diagram.
 
 
-#### Definitions 
+## Definitions 
 - Switch: The signal that the State machine uses. Button or key inputs are translated into Switches.
 - Button: Physical button on the Arduino.
 - Key: Function Keys F1 - F9.
 - C#: Programming language used to create Virtual Morse
 - .NET: C# Framework used to Manage COM ports and GUI
 
-### State Machine
+## State Machine
 There are currently 10 different switches in the system. The functionality of each switch is determined by the state machine, which handles the main logic of the program. A state machine is basically a flowchart, where depending on the inputs you give it, it moves from state to state. This functionality of the state machine allows us to let one switch to do multiple different things, depending on the context surrounding it. The following headers are the currently implemented States, and what each switch does in that state.
 
-#### Typing State
+### Typing State
 The typing state is the main state of the program. In it, a user can input Morse code to the document, alongside with other writing tools such as capitalization and saving.
 
 - Switch 1 - Command: moves to command state.
@@ -25,7 +25,7 @@ The typing state is the main state of the program. In it, a user can input Morse
 - Switch 9 - Command: moves to command state.
 - Switch 10 - Command: moves to command state.
 
-#### Command State
+### Command State
 The command state is where different functions can be implemented. Currently, the command state deals with e-mail, printing, and other various functions.
 - Switch 1 - Command: moves to punctuation state.
 - Switch 2 - Print Page: prints the current document.
@@ -49,7 +49,7 @@ The command to be executed is determined by the character read by Enter Command.
 - "n" - Add Nickname: Stores the specified nickname. Used in tandem with Store Email Address to add entries to the address book.
 - "a" - Store Email Address: stores the specified email address, alongside the already stored nickname to the address book.
 
-#### Punctuation State
+### Punctuation State
 The punctuation state is used to quickly add punctuation to page, as their Morse equivalents take 6 - 8 dots or dashes to enter.
 - Switch 1 - Command: moves to typing state.
 - Switch 2 - Apostrophe: adds an apostrophe to the current word.
@@ -62,7 +62,7 @@ The punctuation state is used to quickly add punctuation to page, as their Morse
 - Switch 9 - Command: moves to the typing state.
 - Switch 10 - Command: moves to the typing state.
 
-#### Confirmation State
+### Confirmation State
 The confirmation state is used in tandem with the command state. Functions such as sending a reply and clearing the document are irreversible, so this state is implemented to prevent accidentally executing these commands.
 - Switch 1: nothing
 - Switch 2: nothing
