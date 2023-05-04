@@ -8,7 +8,8 @@ This serves as a reference guide for the Spring 2023 senior capstone project at 
 * [Installation Instructions](https://github.com/andrewsng/assistive-technology/wiki/Installation-Instructions)
 * [Printing](https://github.com/andrewsng/assistive-technology/wiki/Printing)
 * [System Architecture](https://github.com/andrewsng/assistive-technology/wiki/System-Architecture)
-* [System Description](https://github.com/andrewsng/assistive-technology/wiki/System-Description)
+* [System Description](https://github.com/andrewsng/assistive-technology/wiki/System-Description)* [System Description]
+* [Unaddressed Notes and Questions](https://github.com/andrewsng/assistive-technology/wiki/Unaddressed-Notes-and-Questions)
 
 #### Project Description
 - To clone a local copy of the wiki without any source code: `git clone https://github.com/andrewsng/assistive-technology.wiki.git`
